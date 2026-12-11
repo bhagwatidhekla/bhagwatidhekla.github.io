@@ -135,3 +135,13 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--m
   .brand { font-size: 16px; }
   .flow { grid-template-columns: 1fr; }
 }
+
+/* Figures and tables on case pages */
+.fig { margin: 18px 0 6px; }
+.fig img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.fig figcaption { font-size: 14px; color: var(--muted); margin-top: 6px; }
+.tbl-wrap { overflow-x: auto; margin: 14px 0; }
+table.tbl { border-collapse: collapse; width: 100%; font-size: 15px; background: var(--card); }
+table.tbl th, table.tbl td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+table.tbl th { background: var(--accent-soft); font-weight: 600; }
+.part { font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin: 44px 0 0; padding-top: 22px; border-top: 1px solid var(--line); }

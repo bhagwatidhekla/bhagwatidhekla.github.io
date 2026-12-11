@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SBTi near-term and net-zero targets with mitigation pathways | Bhagwati Sharan Dhekla</title>
-  <meta name="description" content="Near-term and net-zero science-based targets, with mitigation pathways to each, for a mid-size Indian petrochemical company.">
+  <title>SBTi target setting and decarbonisation pathway modelling | Bhagwati Sharan Dhekla</title>
+  <meta name="description" content="SBTi near-term and net-zero target setting with decarbonisation pathways: a freelance project for an Indian petrochemical company, and an open model built on Atul Ltd's public BRSR data.">
   <link rel="stylesheet" href="../style.css?v=4">
 </head>
 <body>
@@ -22,17 +22,19 @@
   <div class="wrap case-head">
     <a class="back" href="../index.html#work">&larr; All case studies</a>
     <p class="eyebrow" style="margin-top:22px">Case study</p>
-    <span class="badge soon">Repo coming soon</span>
-    <h1>SBTi near-term and net-zero targets with mitigation pathways</h1>
-    <p class="lead">Near-term and net-zero science-based targets, with mitigation pathways to each, for a mid-size Indian petrochemical company.</p>
+    <span class="badge live">Open model live</span>
+    <h1>SBTi target setting and decarbonisation pathway modelling</h1>
+    <p class="lead">I set near-term and long-term net-zero targets for an Indian petrochemical company, with a mitigation pathway to each. Then I rebuilt the method as an open model and ran it on a listed chemical company's public data.</p>
     <div class="facts">
-      <div class="fact"><div class="k">Type</div><div class="v">Freelance advisory project</div></div>
-      <div class="fact"><div class="k">Sector</div><div class="v">Petrochemicals, India</div></div>
+      <div class="fact"><div class="k">Type</div><div class="v">Freelance project + open model</div></div>
+      <div class="fact"><div class="k">Sector</div><div class="v">Petrochemicals and chemicals, India</div></div>
       <div class="fact"><div class="k">Scope</div><div class="v">Scope 1, 2 and 3, corporate level</div></div>
-      <div class="fact"><div class="k">Standard</div><div class="v">SBTi Corporate Net-Zero Standard</div></div>
+      <div class="fact"><div class="k">Standard</div><div class="v">SBTi Near-Term Criteria v5.3.1, Corporate Net-Zero Standard v1.3</div></div>
     </div>
   </div>
   <div class="wrap case-body">
+
+    <p class="part">Part 1: Freelance project</p>
     <h2>The problem</h2>
     <ul>
       <li>The company had a full Scope 1, 2 and 3 inventory but needed SBTi-aligned near-term and net-zero targets, and a clear path to reach each one.</li>
@@ -55,13 +57,80 @@
       <li>Near-term and net-zero targets and both mitigation pathways delivered, with the model, deck and methodology document.</li>
       <li>The client's SBTi validation submission was filed before the deadline in October 2026.</li>
     </ul>
-    <h2>Coming next: open repo</h2>
+    <p style="color:var(--muted);font-size:15px">Client name and data are not shared.</p>
+
+    <p class="part">Part 2: Open model on public data</p>
+    <h2>What I built</h2>
+    <p>An open model, in Python and in Excel, that takes any base-year inventory, checks it against the SBTi criteria, sets the minimum near-term and long-term net-zero targets, and builds a year-by-year pathway from abatement levers to net zero. It uses the updated absolute contraction method SBTi brought in in April 2026, and it first rebuilds SBTi's own reference table to prove the maths matches.</p>
+    <p>I ran it on <strong>Atul Ltd</strong>, using its FY2025-26 BRSR. Atul's BRSR says it plans to validate targets with SBTi, so this shows what its targets could look like under today's rules. The project covers both near-term and net-zero target setting.</p>
+
+    <figure class="fig">
+      <img src="../assets/sbti/fig1_inventory.png" alt="Atul Ltd FY2025-26 emissions: Scope 1 405,558 t (16%), Scope 2 202,993 t (8%), Scope 3 1,911,879 t (76%)">
+      <figcaption>Scope 3 is 76% of the footprint, so a Scope 3 target is required (criterion C4).</figcaption>
+    </figure>
+
+    <h2>Targets: near-term and net zero</h2>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <tr><th></th><th>Base FY2025-26</th><th>Minimum target FY2032-33</th><th>Rate</th></tr>
+        <tr><td>Scope 1+2 (1.5C)</td><td>608,551 t</td><td>411,620 t (-32.4%)</td><td>4.62% a year</td></tr>
+        <tr><td>Scope 3 (well-below 2C)</td><td>1,911,879 t</td><td>1,510,384 t (-21.0%)</td><td>3.00% a year</td></tr>
+      </table>
+    </div>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <tr><th></th><th>Base FY2025-26</th><th>Long-term target FY2049-50</th><th>With the modelled levers</th></tr>
+        <tr><td>Scope 1+2 (1.5C)</td><td>608,551 t</td><td>60,855 t (-90%)</td><td>Met, 30,963 t inside</td></tr>
+        <tr><td>Scope 3 (1.5C)</td><td>1,911,879 t</td><td>191,188 t (-90%)</td><td>Short by 23,355 t</td></tr>
+        <tr><td>Net zero, value chain</td><td>2,520,430 t</td><td>FY2049-50</td><td>About 244,000 t left to neutralise</td></tr>
+      </table>
+    </div>
+
+    <figure class="fig">
+      <img src="../assets/sbti/fig2_scope12_pathway.png" alt="Scope 1+2 pathway: renewable power and boiler fuel switch bring emissions to about 405,000 t by FY2032-33, inside the 411,620 t target">
+      <figcaption>Scope 1+2 is met with 7,001 t to spare. Renewable power does about half the work.</figcaption>
+    </figure>
+    <figure class="fig">
+      <img src="../assets/sbti/fig3_scope3_pathway.png" alt="Scope 3 pathway: levers bring emissions to about 1.71 million t by FY2032-33, 202,945 t above the 1.51 million t target">
+      <figcaption>Scope 3 falls 202,945 t short, so the plan needs a supplier engagement target as well.</figcaption>
+    </figure>
+    <figure class="fig">
+      <img src="../assets/sbti/fig4_bau_to_plan.png" alt="Bar chart from business-as-usual emissions in FY2032-33 to the plan, showing the saving from each lever">
+      <figcaption>From business as usual to the plan in FY2032-33. Supplier action on purchased goods and renewable power give the largest cuts.</figcaption>
+    </figure>
+    <figure class="fig">
+      <img src="../assets/sbti/fig5_net_zero_pathway.png" alt="Net-zero pathway: total emissions fall from 2.52 million t to about 244,000 t by FY2049-50, against the SBTi line and the 90% long-term level">
+      <figcaption>The net-zero pathway to FY2049-50. About 244,000 t remains and would need permanent carbon removals.</figcaption>
+    </figure>
+
+    <h2>What I found</h2>
     <ul>
-      <li>Python notebook that sets near-term and net-zero targets from any base-year inventory</li>
-      <li>Sample inventory for a made-up company</li>
-      <li>Methodology note template</li>
+      <li>The April 2026 update matters. Under the old rule, a FY2032-33 target from this base year needed a 50.4% cut. Under the new method it is 32.4%, because the rate now depends on the years left to net zero and the mix of Scope 1 and 2.</li>
+      <li>Scope 1+2 is reachable. The plan rests on group captive renewable power and a fuel switch in boilers and the captive power plant.</li>
+      <li>Scope 3 is the hard part. I'd pair an absolute target with a supplier engagement target on purchased goods (C19). Both count towards the 67% coverage rule.</li>
+      <li>Net zero is a Scope 3 question. Scope 1+2 reaches its 90% cut through renewable power, fuel switching and electrification. Scope 3 needs almost all purchased-goods suppliers on board, and about 244,000 t still has to be neutralised with permanent removals.</li>
+      <li>Growth decides the answer. At 2% a year both targets are met. At 6% both are missed.</li>
+      <li>Before submission, Atul would need to screen the five Scope 3 categories it doesn't report, especially end of life of sold products, and explain why Scope 1 fell 38% in a year.</li>
     </ul>
-    <div class="note"><strong>Repo in progress:</strong> the open notebook and templates for this project are being prepared. Client name and data are not shared.</div>
+
+    <h2>Standards used</h2>
+    <ul>
+      <li>SBTi Corporate Near-Term Criteria v5.3.1, Corporate Net-Zero Standard v1.3.2 and Net-Zero Standard Criteria v1.3.1</li>
+      <li>SBTi CNZS V1.3 Method Appendix (updated absolute contraction approach)</li>
+      <li>SBTi Chemical Sector Pathways and Implementation Criteria (Dec 2025)</li>
+      <li>GHG Protocol Corporate Standard and Scope 3 Standard</li>
+    </ul>
+
+    <h2>In the repo</h2>
+    <ul>
+      <li>Excel model with live formulas: inputs, assumptions, SBTi rules, target options, lever register, pathways to net zero, scenarios and quality checks</li>
+      <li>Methodology report and a 14-slide deck, in the same format I use for client work</li>
+      <li>Jupyter notebook and Python module that give the same results and work on any inventory</li>
+      <li>Input files with the BRSR page for every number</li>
+    </ul>
+    <p><a class="btn" href="https://github.com/bhagwatidhekla/sbti-decarbonisation-pathways">View the model on GitHub</a></p>
+
+    <div class="note">Atul Ltd data is from its public FY2025-26 BRSR. This is an independent learning exercise, not Atul's target. Growth and lever sizes are my assumptions.</div>
   </div>
 </main>
 <footer>
