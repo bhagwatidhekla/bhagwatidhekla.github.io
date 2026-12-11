@@ -12,6 +12,8 @@
   --max: 980px;
 }
 * { box-sizing: border-box; }
+html, body { overflow-x: hidden; }
+h1, h2, h3, p, li { overflow-wrap: break-word; }
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
@@ -106,7 +108,12 @@ section { padding: 44px 0; border-top: 1px solid var(--line); }
 footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
 
 @media (max-width: 640px) {
-  h1 { font-size: 31px; }
-  nav a { margin-left: 12px; font-size: 14px; }
+  .wrap { padding-left: 20px; padding-right: 20px; }
+  h1 { font-size: 30px; }
+  .lead { font-size: 17px; }
+  .highlight { padding: 18px 20px; }
+  .highlight .big { font-size: 28px; }
+  nav a { margin-left: 14px; font-size: 14px; }
+  nav a.wide { display: none; }
   .hero { padding-top: 42px; padding-bottom: 28px; }
 }
