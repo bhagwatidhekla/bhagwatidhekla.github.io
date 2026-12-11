@@ -40,7 +40,7 @@ nav a { margin-left: 20px; color: var(--muted); text-decoration: none; font-size
 nav a:hover { color: var(--accent); }
 
 /* Hero */
-.hero { padding: 64px 0 40px; }
+.hero { padding-top: 64px; padding-bottom: 40px; }
 .eyebrow { color: var(--accent); font-weight: 600; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; margin: 0 0 10px; }
 h1 { font-size: 40px; line-height: 1.2; margin: 0 0 16px; }
 h2 { font-size: 27px; margin: 0 0 14px; }
@@ -91,7 +91,7 @@ section { padding: 44px 0; border-top: 1px solid var(--line); }
 .timeline ul { margin: 6px 0 0; padding-left: 18px; color: var(--muted); font-size: 16px; }
 
 /* Case study page */
-.case-head { padding: 52px 0 26px; }
+.case-head { padding-top: 52px; padding-bottom: 26px; }
 .case-head .back { font-size: 15px; text-decoration: none; }
 .facts { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 22px 0 0; }
 .fact { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
@@ -108,5 +108,5 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--m
 @media (max-width: 640px) {
   h1 { font-size: 31px; }
   nav a { margin-left: 12px; font-size: 14px; }
-  .hero { padding: 42px 0 28px; }
+  .hero { padding-top: 42px; padding-bottom: 28px; }
 }
