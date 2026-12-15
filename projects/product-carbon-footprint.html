@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product carbon footprint | Bhagwati Sharan Dhekla</title>
+  <meta name="description" content="An ISO 14067 cradle-to-gate carbon footprint of Hindalco primary aluminium ingot on public data: 19.64 t CO2e per tonne, 75% from coal-fired smelter power.">
+  <link rel="canonical" href="https://bhagwatidhekla.github.io/projects/product-carbon-footprint.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#1f6f4a">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Bhagwati Sharan Dhekla">
+  <meta property="og:title" content="Product carbon footprint | Bhagwati Sharan Dhekla">
+  <meta property="og:description" content="An ISO 14067 cradle-to-gate carbon footprint of Hindalco primary aluminium ingot on public data: 19.64 t CO2e per tonne, 75% from coal-fired smelter power.">
+  <meta property="og:url" content="https://bhagwatidhekla.github.io/projects/product-carbon-footprint.html">
+  <meta property="og:image" content="https://bhagwatidhekla.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bhagwati Sharan Dhekla, ESG data, GHG accounting and advisory">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../style.css?v=8">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img src="../assets/name-signature.png" alt="Bhagwati Sharan Dhekla" width="820" height="126"></a>
+    <nav>
+      <a href="../index.html#work">Work</a>
+      <a class="wide" href="../index.html#experience">Experience</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap case-head">
+    <a class="back" href="../index.html#work">&larr; All case studies</a>
+    <p class="eyebrow" style="margin-top:22px">Case study</p>
+    <span class="badge live">Model live</span>
+    <h1>Product carbon footprint</h1>
+    <p class="lead">I calculated the cradle-to-gate carbon footprint of one tonne of Hindalco primary aluminium ingot under ISO 14067, the number an EU car maker or packaging buyer now asks its supplier for.</p>
+    <div class="facts">
+      <div class="fact"><div class="k">Type</div><div class="v">Product footprint model and worked example</div></div>
+      <div class="fact"><div class="k">Sector</div><div class="v">Aluminium, India (Hindalco Industries, public data)</div></div>
+      <div class="fact"><div class="k">Scope</div><div class="v">1 t primary ingot, cradle-to-gate, FY2025-26</div></div>
+      <div class="fact"><div class="k">Standard</div><div class="v">ISO 14067:2018; GHG Protocol Product Standard (Sept 2011); IAI guidance v2.0 (Aug 2021)</div></div>
+    </div>
+  </div>
+  <div class="wrap case-body">
+
+    <h2>The problem</h2>
+    <ul>
+      <li>European buyers of aluminium now ask for a carbon footprint per tonne of product, not a company total.</li>
+      <li>The EU CBAM counts only direct emissions for aluminium, so it misses most of the footprint of a metal made with coal power.</li>
+      <li>Hindalco reports a company emissions intensity, but not a product footprint by stage that a buyer could use in its Scope 3.</li>
+    </ul>
+
+    <h2>My approach</h2>
+    <ul>
+      <li>Built the material chain for one tonne of ingot: alumina, bauxite, carbon anodes, caustic soda, lime and aluminium fluoride.</li>
+      <li>Averaged published smelter energy across Hindalco&rsquo;s four smelters and converted it to AC power: 14.2 MWh per tonne.</li>
+      <li>Built the captive coal power factor the way the IAI guidance asks: combustion, coal mining and rail, and line losses. It comes to 1.051 t CO2e per MWh.</li>
+      <li>Added refinery steam and calcination fuel, anode CO2, PFC, upstream materials and transport: 20 lines in six stages.</li>
+      <li>Tested six scenarios, eleven sensitivities and a Monte Carlo run of 10,000 draws, and scored the data quality of every line.</li>
+    </ul>
+
+    <h2>Standard used</h2>
+    <ul>
+      <li>ISO 14067:2018 Carbon footprint of products (August 2018, confirmed 2024)</li>
+      <li>GHG Protocol Product Life Cycle Accounting and Reporting Standard (September 2011)</li>
+      <li>IAI Good Practice for Primary Aluminium Product Carbon Footprints, v2.0 (August 2021)</li>
+    </ul>
+
+    <h2>Result</h2>
+    <p>The footprint is 19.64 t CO2e per tonne of ingot, with a 90% range of 19.14 to 20.26 t. Smelter electricity from captive coal power is 14.79 t of it (75.3%). That is 33% above the 2023 global average of 14.8 t. The Hindalco-operated part, 18.84 t, is within 1.9% of Hindalco&rsquo;s reported Scope 1 and 2 intensity of 19.2 t, so the model reconciles.</p>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th scope="col">Stage</th><th scope="col">Line</th><th scope="col">t CO2e per t</th><th scope="col">Share</th></tr></thead>
+        <tbody>
+        <tr><td>Electrolysis</td><td>Electricity</td><td>14.791</td><td>75.3%</td></tr>
+        <tr><td>Electrolysis</td><td>Anode CO2</td><td>1.600</td><td>8.1%</td></tr>
+        <tr><td>Alumina refining</td><td>Coal for steam</td><td>1.557</td><td>7.9%</td></tr>
+        <tr><td>Alumina refining</td><td>Furnace oil for calcination</td><td>0.444</td><td>2.3%</td></tr>
+        <tr><td>Alumina refining</td><td>Electricity</td><td>0.283</td><td>1.4%</td></tr>
+        <tr><td>Alumina refining</td><td>Caustic soda</td><td>0.186</td><td>0.9%</td></tr>
+        <tr><td>Electrolysis</td><td>PFC</td><td>0.176</td><td>0.9%</td></tr>
+        <tr><td>Anode production</td><td>Calcined coke</td><td>0.129</td><td>0.7%</td></tr>
+        <tr><td>Total</td><td>All 20 lines</td><td>19.641</td><td>100%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>What I built</h2>
+    <p>An Excel model with live formulas across 12 sheets, including a cases engine with one column per scenario, and a Python engine and notebook that give the same numbers (124 of 124 checks pass). Every input has its source, 25 assumptions are labelled and nine data issues are logged.</p>
+
+    <p class="zoom-hint">Tap any chart to open it full size.</p>
+    <figure class="fig">
+      <a class="zoom" href="../assets/pcf/fig1_stages.png" target="_blank" rel="noopener"><img src="../assets/pcf/fig1_stages.png" alt="Cradle-to-gate footprint by stage: electrolysis 16.59 t, alumina refining 2.56 t, anode production 0.25 t, casting 0.18 t; total 19.64 t CO2e per t ingot." width="1167" height="579" loading="lazy" decoding="async"></a>
+      <figcaption>Electrolysis is 84.5% of the footprint.</figcaption>
+    </figure>
+    <figure class="fig">
+      <a class="zoom" href="../assets/pcf/fig2_hotspots.png" target="_blank" rel="noopener"><img src="../assets/pcf/fig2_hotspots.png" alt="Top ten lines. Smelter electricity 14.79 t (75.3%), anode CO2 1.60 t, coal for refinery steam 1.56 t, furnace oil for calcination 0.44 t." width="1706" height="756" loading="lazy" decoding="async"></a>
+      <figcaption>Smelter electricity alone is three quarters of the total.</figcaption>
+    </figure>
+    <figure class="fig">
+      <a class="zoom" href="../assets/pcf/fig3_scenarios.png" target="_blank" rel="noopener"><img src="../assets/pcf/fig3_scenarios.png" alt="Footprint under six cases: base 19.64, Utkal efficiency 19.35, 200 MW round-the-clock renewables 18.46, 50% renewable 12.24, 100% renewable 4.75, plus inert anodes 2.16 t." width="1313" height="878" loading="lazy" decoding="async"></a>
+      <figcaption>Only clean smelter power brings the footprint near 4 t.</figcaption>
+    </figure>
+    <figure class="fig">
+      <a class="zoom" href="../assets/pcf/fig4_tornado.png" target="_blank" rel="noopener"><img src="../assets/pcf/fig4_tornado.png" alt="Sensitivity of the footprint. The coal CO2 factor moves it by 0.49 t either way and the heat rate by 0.46 t; AR4 GWPs lower it by 0.04 t." width="1627" height="781" loading="lazy" decoding="async"></a>
+      <figcaption>Power plant data drive the uncertainty.</figcaption>
+    </figure>
+    <figure class="fig">
+      <a class="zoom" href="../assets/pcf/fig5_monte_carlo.png" target="_blank" rel="noopener"><img src="../assets/pcf/fig5_monte_carlo.png" alt="Monte Carlo histogram of 10,000 runs. Mean 19.70 t; 90% of runs between 19.14 and 20.26 t." width="1243" height="682" loading="lazy" decoding="async"></a>
+      <figcaption>The answer is robust to the data gaps.</figcaption>
+    </figure>
+    <figure class="fig">
+      <a class="zoom" href="../assets/pcf/fig6_compare.png" target="_blank" rel="noopener"><img src="../assets/pcf/fig6_compare.png" alt="Comparison: CBAM direct emissions 1.856 t, IAI low-carbon reference 4.0 t, IAI global average 14.8 t, Hindalco reported Scope 1+2 19.2 t, this model operated part 18.84 t and full footprint 19.64 t." width="1351" height="746" loading="lazy" decoding="async"></a>
+      <figcaption>CBAM counts under a tenth of the product footprint.</figcaption>
+    </figure>
+
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th scope="col">Case</th><th scope="col">What changes</th><th scope="col">t CO2e per t</th><th scope="col">Change</th></tr></thead>
+        <tbody>
+        <tr><td>S0</td><td>Base FY2025-26</td><td>19.64</td><td>-0.00</td></tr>
+        <tr><td>S1</td><td>All refineries at Utkal efficiency</td><td>19.35</td><td>-0.29</td></tr>
+        <tr><td>S2</td><td>Planned 200 MW round-the-clock renewables</td><td>18.46</td><td>-1.18</td></tr>
+        <tr><td>S3</td><td>50% renewable smelter power</td><td>12.24</td><td>-7.40</td></tr>
+        <tr><td>S4</td><td>100% renewable smelter power</td><td>4.75</td><td>-14.89</td></tr>
+        <tr><td>S5</td><td>S4 plus refinery upgrades and inert anodes</td><td>2.16</td><td>-17.49</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>What I found</h2>
+    <ul>
+      <li>Hindalco ingot is a high-carbon product because of its power source, not its process. Smelter electricity is 75.3% of the footprint.</li>
+      <li>Alumina refining is the second hotspot at 2.56 t, mostly coal for steam. Bringing every refinery to Utkal&rsquo;s efficiency saves only 0.29 t.</li>
+      <li>The planned 200 MW round-the-clock renewable supply cuts 1.18 t. It is a start, not a step change.</li>
+      <li>With 100% renewable smelter power the footprint falls to 4.75 t, close to the IAI low-carbon reference of 4 t.</li>
+      <li>CBAM sees under a tenth of the footprint: 1.856 t of direct emissions, or 9.4%. An EU buyer of 20,000 t a year would carry about 392,829 t CO2e in its Scope 3.</li>
+      <li>86.4% of the result rests on Hindalco&rsquo;s own published data. The secondary data share, which the IAI asks to be disclosed, is 13.6%.</li>
+      <li>What would change the answer: AC power by smelter, output by smelter and refinery, the calorific basis of the heat rate, and current refinery energy use.</li>
+    </ul>
+
+    <h2>Standards used</h2>
+    <ul>
+      <li>ISO 14067:2018 Greenhouse gases: Carbon footprint of products (Edition 1, August 2018; reviewed and confirmed 2024)</li>
+      <li>GHG Protocol Product Life Cycle Accounting and Reporting Standard (WRI and WBCSD, September 2011)</li>
+      <li>IAI Good Practice for Calculation of Primary Aluminium and Precursor Product Carbon Footprints, v2.0 (August 2021); IAI Aluminium Sector Greenhouse Gas Protocol (October 2006)</li>
+      <li>IPCC 2006 Guidelines for National Greenhouse Gas Inventories; IPCC AR6 Working Group I (August 2021) for GWP100</li>
+      <li>Hindalco Integrated Annual Report 2025-26; European Aluminium Environmental Profile Report (February 2018)</li>
+    </ul>
+
+    <h2>In the repo</h2>
+    <ul>
+      <li>Excel model: inputs, assumptions, rules, cases engine, footprint, scenarios, sensitivity, uncertainty, data quality, data issues and 124 checks</li>
+      <li>Python engine, charts and a Jupyter notebook</li>
+      <li>Input files with the source for every number, and a data quality score for every line</li>
+      <li>Methodology report and a 13-slide deck</li>
+    </ul>
+    <p><a class="btn" href="https://github.com/bhagwatidhekla/product-carbon-footprint" target="_blank" rel="noopener">View the model on GitHub</a></p>
+
+    <div class="note">Independent learning project on Hindalco&rsquo;s public FY2025-26 disclosures and public industry data. It is not a verified product footprint and must not be used for product claims. Not affiliated with or endorsed by Hindalco. No client or employer data is used.</div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">&copy; 2026 Bhagwati Sharan Dhekla. All case studies use public or anonymised information. No client or employer data is shared.</div>
+</footer>
+</body>
+</html>

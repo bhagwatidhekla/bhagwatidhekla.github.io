@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scope 3 screening calculator | Bhagwati Sharan Dhekla</title>
+  <meta name="description" content="A spend-based Scope 3 screening across all 15 categories for Atul Ltd from public data: 0.73 Mt at market rates, 2.28 Mt at PPP, against 1.91 Mt reported.">
+  <link rel="canonical" href="https://bhagwatidhekla.github.io/projects/scope3-screening.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#1f6f4a">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Bhagwati Sharan Dhekla">
+  <meta property="og:title" content="Scope 3 screening calculator | Bhagwati Sharan Dhekla">
+  <meta property="og:description" content="A spend-based Scope 3 screening across all 15 categories for Atul Ltd from public data: 0.73 Mt at market rates, 2.28 Mt at PPP, against 1.91 Mt reported.">
+  <meta property="og:url" content="https://bhagwatidhekla.github.io/projects/scope3-screening.html">
+  <meta property="og:image" content="https://bhagwatidhekla.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bhagwati Sharan Dhekla, ESG data, GHG accounting and advisory">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../style.css?v=8">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img src="../assets/name-signature.png" alt="Bhagwati Sharan Dhekla" width="820" height="126"></a>
+    <nav>
+      <a href="../index.html#work">Work</a>
+      <a class="wide" href="../index.html#experience">Experience</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap case-head">
+    <a class="back" href="../index.html#work">&larr; All case studies</a>
+    <p class="eyebrow" style="margin-top:22px">Case study</p>
+    <span class="badge live">Calculator live</span>
+    <h1>Scope 3 screening calculator</h1>
+    <p class="lead">I screened all 15 Scope 3 categories for a listed Indian chemical maker from its public accounts, to show where its value chain emissions sit and where better data pays off.</p>
+    <div class="facts">
+      <div class="fact"><div class="k">Type</div><div class="v">Screening model and worked example</div></div>
+      <div class="fact"><div class="k">Sector</div><div class="v">Specialty chemicals, India (Atul Ltd, public data)</div></div>
+      <div class="fact"><div class="k">Coverage</div><div class="v">All 15 categories, FY2025-26</div></div>
+      <div class="fact"><div class="k">Standard</div><div class="v">GHG Protocol Scope 3 Standard (2011); Technical Guidance v1.0 (2013); US EPA factors v1.3 (2024)</div></div>
+    </div>
+  </div>
+  <div class="wrap case-body">
+
+    <h2>The problem</h2>
+    <ul>
+      <li>For a chemical maker, most of the footprint sits outside its own plants: in the raw materials it buys and in what happens to its products.</li>
+      <li>Supplier data is thin, so companies start from what they spend and generic factors. That first estimate decides where effort goes next.</li>
+      <li>Atul reports 1,911,879 tCO2e of Scope 3 for ten categories, with no split by category and no assurance. I wanted to see whether a public-data screening lands near that figure and what it leaves out.</li>
+    </ul>
+
+    <h2>My approach</h2>
+    <ul>
+      <li>Took 27 lines from Atul's FY2025-26 standalone profit and loss, note 28 and cash flow, and sorted each into a purchase or not (tax, pay and accounting entries are out).</li>
+      <li>Mapped each purchase line to US industry sectors and applied the US EPA's supply chain factors, with margins, after converting rupees to 2022 dollars.</li>
+      <li>Ran the base case at the market exchange rate, and a second case at purchasing power parity, because a rupee buys more goods in India than its dollar value suggests.</li>
+      <li>Estimated the categories with no spend line from public tonnes, headcount, carbon content and subsidiary revenue.</li>
+      <li>Tested eight drivers for sensitivity and rated each category's data quality to build a focus list.</li>
+    </ul>
+
+    <h2>Standard used</h2>
+    <ul>
+      <li>GHG Protocol Corporate Value Chain (Scope 3) Standard (2011) and Technical Guidance for Calculating Scope 3 Emissions v1.0 (2013)</li>
+      <li>US EPA Supply Chain GHG Emission Factors v1.3 (NAICS-6, 2022 USD, AR5), released 5 July 2024</li>
+    </ul>
+
+    <h2>Result</h2>
+    <p>The base case gives 731,726 tCO2e, 38% of what Atul reports. At purchasing power parity it gives 2,278,245 t. Purchased goods and services are the largest category in every case.</p>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th scope="col">Case</th><th scope="col">tCO2e</th><th scope="col">Share of reported</th></tr></thead>
+        <tbody>
+        <tr><td>Base: market exchange rate, all 15 categories</td><td>731,726</td><td>38%</td></tr>
+        <tr><td>PPP conversion, all 15 categories</td><td>2,278,245</td><td>119%</td></tr>
+        <tr><td>Atul's boundary (Cat 1-4, 6-9, 13, 15), market rate</td><td>520,258</td><td>27%</td></tr>
+        <tr><td>Atul's boundary, PPP conversion</td><td>1,913,545</td><td>100%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>What I built</h2>
+    <p>An Excel model with live formulas across 15 sheets, a Python engine that gives the same numbers (96 of 96 checks pass), four scenarios, a sensitivity test and a focus list. Every input has its page number, and 33 assumptions are labelled.</p>
+
+    <p class="zoom-hint">Tap any chart to open it full size.</p>
+    <figure class="fig">
+      <a class="zoom" href="../assets/scope3/fig1_categories.png" target="_blank" rel="noopener"><img src="../assets/scope3/fig1_categories.png" alt="Base case by category. Purchased goods and services 357,726 t, end of life 166,344 t, investments 77,661 t, fuel and energy 58,798 t. Categories 5, 10, 11, 12 and 14 are not reported by Atul." width="1564" height="929" loading="lazy" decoding="async"></a>
+      <figcaption>Half the base case comes from purchased goods. Two unreported categories add 29%.</figcaption>
+    </figure>
+    <figure class="fig">
+      <a class="zoom" href="../assets/scope3/fig2_scenarios.png" target="_blank" rel="noopener"><img src="../assets/scope3/fig2_scenarios.png" alt="Four cases: base 0.73 Mt, PPP 2.28 Mt, Atul's boundary at market rate 0.52 Mt and at PPP 1.91 Mt, against 1.91 Mt reported." width="1173" height="762" loading="lazy" decoding="async"></a>
+      <figcaption>The currency basis sets the size of the answer.</figcaption>
+    </figure>
+    <figure class="fig">
+      <a class="zoom" href="../assets/scope3/fig4_spend_vs_emissions.png" target="_blank" rel="noopener"><img src="../assets/scope3/fig4_spend_vs_emissions.png" alt="Share of mapped spend against share of spend-based emissions by cost line. Chemicals bought are 78% of spend and 93% of emissions." width="1581" height="731" loading="lazy" decoding="async"></a>
+      <figcaption>Chemicals carry far more carbon per rupee than services.</figcaption>
+    </figure>
+    <figure class="fig">
+      <a class="zoom" href="../assets/scope3/fig3_sensitivity.png" target="_blank" rel="noopener"><img src="../assets/scope3/fig3_sensitivity.png" alt="Sensitivity of the base total. Moving from market rate to PPP adds 1.55 Mt. The next largest driver, the share of organic output burned at end of life, swings 250 kt." width="1783" height="731" loading="lazy" decoding="async"></a>
+      <figcaption>One choice, the currency basis, outweighs all the others together.</figcaption>
+    </figure>
+    <figure class="fig">
+      <a class="zoom" href="../assets/scope3/fig5_focus.png" target="_blank" rel="noopener"><img src="../assets/scope3/fig5_focus.png" alt="Categories by share of the base total and data quality. Purchased goods, end of life and investments are large and poor quality." width="1346" height="781" loading="lazy" decoding="async"></a>
+      <figcaption>Better data pays off first in categories 1, 12 and 15.</figcaption>
+    </figure>
+
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th scope="col">Category</th><th scope="col">tCO2e (base)</th><th scope="col">Share</th><th scope="col">Atul reports</th></tr></thead>
+        <tbody>
+        <tr><td>1. Purchased goods and services</td><td>357,726</td><td>48.9%</td><td>Yes</td></tr>
+        <tr><td>2. Capital goods</td><td>2,768</td><td>0.4%</td><td>Yes</td></tr>
+        <tr><td>3. Fuel- and energy-related activities</td><td>58,798</td><td>8.0%</td><td>Yes</td></tr>
+        <tr><td>4. Upstream transportation and distribution</td><td>13,671</td><td>1.9%</td><td>Yes</td></tr>
+        <tr><td>5. Waste generated in operations</td><td>1,837</td><td>0.3%</td><td>No</td></tr>
+        <tr><td>6. Business travel</td><td>1,237</td><td>0.2%</td><td>Yes</td></tr>
+        <tr><td>7. Employee commuting</td><td>1,861</td><td>0.3%</td><td>Yes</td></tr>
+        <tr><td>8. Upstream leased assets</td><td>158</td><td>0.0%</td><td>Yes</td></tr>
+        <tr><td>9. Downstream transportation and distribution</td><td>6,380</td><td>0.9%</td><td>Yes</td></tr>
+        <tr><td>10. Processing of sold products</td><td>43,286</td><td>5.9%</td><td>No</td></tr>
+        <tr><td>11. Use of sold products</td><td>0</td><td>0.0%</td><td>No</td></tr>
+        <tr><td>12. End-of-life treatment of sold products</td><td>166,344</td><td>22.7%</td><td>No</td></tr>
+        <tr><td>13. Downstream leased assets</td><td>0</td><td>0.0%</td><td>Yes</td></tr>
+        <tr><td>14. Franchises</td><td>0</td><td>0.0%</td><td>No</td></tr>
+        <tr><td>15. Investments</td><td>77,661</td><td>10.6%</td><td>Yes</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>What I found</h2>
+    <ul>
+      <li>The currency choice matters more than anything else. Converting spend at purchasing power instead of the market rate moves the total by 1.55 Mt, more than every other assumption together (0.49 Mt). A market-rate screening is a floor for an Indian manufacturer.</li>
+      <li>Purchased chemicals are the hotspot. They are 78% of mapped spend but 93% of spend-based emissions, and category 1 is 49% of the base total (69% at PPP).</li>
+      <li>Two categories Atul does not report look material. End of life of sold products (166,344 t) and processing of sold products (43,286 t) are 29% of the base case. The Standard asks for any exclusion to be disclosed and justified.</li>
+      <li>On Atul's own boundary at PPP, the screening lands within 0.1% of the reported figure. That is a coincidence of assumptions, not proof, but it shows the reported total is plausible.</li>
+      <li>Investments add 77,661 t from Rs 710 crore of subsidiary revenue. On a group boundary these would move into Scope 1 and 2.</li>
+      <li>What would change the answer: purchase quantities for the top chemicals, the carbon content and end markets of Atul's products, and each subsidiary's own inventory.</li>
+    </ul>
+
+    <h2>Standards used</h2>
+    <ul>
+      <li>GHG Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard (2011). The revision is under way; the draft has not yet gone to public consultation, so the 2011 Standard applies.</li>
+      <li>GHG Protocol Technical Guidance for Calculating Scope 3 Emissions, version 1.0 (2013)</li>
+      <li>GHG Protocol Corporate Standard, revised edition (2004)</li>
+      <li>US EPA Supply Chain GHG Emission Factors v1.3, released 5 July 2024</li>
+      <li>SEBI BRSR Core, circular of 12 July 2023 (Atul's reported Scope 3, Principle 6)</li>
+    </ul>
+
+    <h2>In the repo</h2>
+    <ul>
+      <li>Excel model: inputs, assumptions, parameters, factors, spend mapping, all 15 categories, four scenarios, sensitivity, focus list, data issues and 96 checks</li>
+      <li>Python engine, charts and a Jupyter notebook</li>
+      <li>Input files with the source page for every number</li>
+      <li>Methodology report and a 13-slide deck</li>
+    </ul>
+    <p><a class="btn" href="https://github.com/bhagwatidhekla/scope3-screening-calculator" target="_blank" rel="noopener">View the calculator on GitHub</a></p>
+
+    <div class="note">Independent learning project on Atul Ltd's public FY2025-26 disclosures. It is a screening, not an inventory. Not affiliated with or endorsed by Atul Ltd. No client or employer data is used.</div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">&copy; 2026 Bhagwati Sharan Dhekla. All case studies use public or anonymised information. No client or employer data is shared.</div>
+</footer>
+</body>
+</html>

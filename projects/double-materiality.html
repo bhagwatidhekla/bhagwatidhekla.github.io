@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Double materiality assessment | Bhagwati Sharan Dhekla</title>
-  <meta name="description" content="A scoring tool that takes a company from a long list of sustainability topics to a final double materiality matrix.">
+  <meta name="description" content="A double materiality assessment under the revised ESRS, run end to end on Atul Ltd public data: 35 impacts, risks and opportunities, 8 of 10 topics material.">
   <link rel="canonical" href="https://bhagwatidhekla.github.io/projects/double-materiality.html">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon-64.png">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Bhagwati Sharan Dhekla">
   <meta property="og:title" content="Double materiality assessment | Bhagwati Sharan Dhekla">
-  <meta property="og:description" content="A scoring tool that takes a company from a long list of sustainability topics to a final double materiality matrix.">
+  <meta property="og:description" content="A double materiality assessment under the revised ESRS, run end to end on Atul Ltd public data: 35 impacts, risks and opportunities, 8 of 10 topics material.">
   <meta property="og:url" content="https://bhagwatidhekla.github.io/projects/double-materiality.html">
   <meta property="og:image" content="https://bhagwatidhekla.github.io/assets/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -37,47 +37,132 @@
   <div class="wrap case-head">
     <a class="back" href="../index.html#work">&larr; All case studies</a>
     <p class="eyebrow" style="margin-top:22px">Case study</p>
-    <span class="badge soon">Coming soon</span>
+    <span class="badge live">Model live</span>
     <h1>Double materiality assessment</h1>
-    <p class="lead">A scoring tool that takes a company from a long list of sustainability topics to a final double materiality matrix.</p>
+    <p class="lead">I ran a full double materiality assessment under the revised ESRS for a listed Indian chemicals company, using only its annual report and BRSR, with every score and threshold open to check.</p>
     <div class="facts">
-      <div class="fact"><div class="k">Type</div><div class="v">Self-built toolkit</div></div>
-      <div class="fact"><div class="k">Sector</div><div class="v">Auto components (fictional company)</div></div>
-      <div class="fact"><div class="k">Lens</div><div class="v">Impact and financial materiality</div></div>
-      <div class="fact"><div class="k">Standard</div><div class="v">ESRS 1 (CSRD)</div></div>
+      <div class="fact"><div class="k">Type</div><div class="v">Assessment toolkit and worked example</div></div>
+      <div class="fact"><div class="k">Sector</div><div class="v">Chemicals, India (Atul Ltd, public data)</div></div>
+      <div class="fact"><div class="k">Coverage</div><div class="v">26 ESRS sub-topics, 35 impacts, risks and opportunities</div></div>
+      <div class="fact"><div class="k">Standard</div><div class="v">ESRS 1 ch.3 as revised by Delegated Regulation (EU) 2026/1563; EFRAG IG 1 (2024)</div></div>
     </div>
   </div>
   <div class="wrap case-body">
-    <!-- DRAFT: read the approach and result lines and fix anything that does not match your work -->
+
     <h2>The problem</h2>
     <ul>
-      <li>Under CSRD, companies must judge each topic two ways: their impact on people and the planet, and the financial risk or opportunity for the business.</li>
-      <li>Many teams run this as a survey without a clear, repeatable scoring method.</li>
+      <li>Under ESRS, a company reports on a topic only if it is material on impact grounds, financial grounds or both. The assessment decides the whole report.</li>
+      <li>The 2026 revision lets companies conclude top-down, drops the binding topic list and leaves thresholds to judgement. Without written rules, two teams reach two answers.</li>
+      <li>Many assessments are a survey and a chart. I wanted one where every score, threshold and judgement can be read, changed and re-run.</li>
     </ul>
-    <h2>My approach (in progress)</h2>
+
+    <h2>My approach</h2>
     <ul>
-      <li>Building a long list of topics from the ESRS topical standards and sector context.</li>
-      <li>Scoring impacts on scale, scope, irremediability and likelihood, and financial effects on magnitude and likelihood.</li>
-      <li>Setting clear thresholds and plotting the results in a materiality matrix.</li>
-      <li>Documenting each step so the assessment can be audited.</li>
+      <li>Took all 26 ESRS sub-topics as the long list and concluded 8 top-down from the business model (4 material, 4 not), with the reason written down.</li>
+      <li>Scored 23 impacts on scale, scope, irremediable character and likelihood, from Atul's FY2025-26 annual report and BRSR, with a page number for every fact.</li>
+      <li>Sized 9 risks and 3 opportunities in rupees crore from a public figure and one labelled assumption each, then placed them in five magnitude bands.</li>
+      <li>Rolled results up from IRO to sub-topic to topic, and ran Strict and Lenient threshold scenarios.</li>
+      <li>Compared the result with the material issues Atul lists in its own BRSR.</li>
     </ul>
+
     <h2>Standard used</h2>
     <ul>
-      <li>ESRS 1 General Requirements, chapter 3</li>
-      <li>EFRAG implementation guidance on materiality assessment</li>
+      <li>ESRS 1 General requirements, chapter 3, as revised by Commission Delegated Regulation (EU) 2026/1563 (adopted 3 July 2026)</li>
+      <li>ESRS 2 General disclosures (revised 2026): IRO-1 and SBM-3</li>
+      <li>EFRAG IG 1 Materiality Assessment Implementation Guidance (May 2024)</li>
     </ul>
-    <h2>What it will deliver</h2>
+
+    <h2>Result</h2>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th scope="col">ESRS topic</th><th scope="col">Result</th><th scope="col">Material sub-topics</th></tr></thead>
+        <tbody>
+        <tr><td>E1 Climate change</td><td>Both</td><td>3 of 3</td></tr>
+        <tr><td>E2 Pollution</td><td>Both</td><td>2 of 5</td></tr>
+        <tr><td>E3 Water and marine resources</td><td>Not material</td><td>0 of 2</td></tr>
+        <tr><td>E4 Biodiversity and ecosystems</td><td>Impact only</td><td>1 of 1</td></tr>
+        <tr><td>E5 Resource use and circular economy</td><td>Impact only</td><td>1 of 2</td></tr>
+        <tr><td>S1 Own workforce</td><td>Both</td><td>2 of 4</td></tr>
+        <tr><td>S2 Workers in the value chain</td><td>Impact only</td><td>1 of 1</td></tr>
+        <tr><td>S3 Affected communities</td><td>Impact only</td><td>1 of 2</td></tr>
+        <tr><td>S4 Consumers and end-users</td><td>Impact only</td><td>1 of 2</td></tr>
+        <tr><td>G1 Business conduct</td><td>Not material</td><td>0 of 4</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>8 of 10 topics are material: E1, E2, S1 on both grounds, E4, E5, S2, S3, S4 on impact grounds. 18 of 35 IROs are material.</p>
+
+    <h2>What I built</h2>
+    <p>An Excel model with live formulas, a Python engine that gives the same numbers (255 of 255 checks pass), a document request list, and a living draft of the ESRS 2 disclosures. Atul does not report under ESRS; this shows how the method works on real public data.</p>
+
+    <p class="zoom-hint">Tap any chart to open it full size.</p>
+    <figure class="fig">
+      <a class="zoom" href="../assets/dma/fig1_matrix.png" target="_blank" rel="noopener"><img src="../assets/dma/fig1_matrix.png" alt="Double materiality matrix by ESRS topic. E1 Climate change, E2 Pollution and S1 Own workforce sit above both thresholds. E4, E5, S2, S3 and S4 are material on impact only. E3 and G1 fall below the line." width="1262" height="964" loading="lazy" decoding="async"></a>
+      <figcaption>E1, E2 and S1 are material on both impact and financial grounds.</figcaption>
+    </figure>
+    <figure class="fig">
+      <a class="zoom" href="../assets/dma/fig2_funnel.png" target="_blank" rel="noopener"><img src="../assets/dma/fig2_funnel.png" alt="Funnel from 26 ESRS sub-topics: 8 concluded top-down, 35 IROs assessed, 18 material IROs, 12 material sub-topics and 8 material topics." width="1618" height="658" loading="lazy" decoding="async"></a>
+      <figcaption>From 26 sub-topics to 8 material topics.</figcaption>
+    </figure>
+    <figure class="fig">
+      <a class="zoom" href="../assets/dma/fig3_subtopics.png" target="_blank" rel="noopener"><img src="../assets/dma/fig3_subtopics.png" alt="Result for each of the 26 sub-topics, coloured by Both, Impact only, Financial only or Not material." width="1148" height="1133" loading="lazy" decoding="async"></a>
+      <figcaption>Climate adaptation is material on financial grounds only.</figcaption>
+    </figure>
+    <figure class="fig">
+      <a class="zoom" href="../assets/dma/fig4_brsr_compare.png" target="_blank" rel="noopener"><img src="../assets/dma/fig4_brsr_compare.png" alt="Comparison of Atul's BRSR material issues with this assessment. E4, S3 and S4 are material only in this assessment. E3 is only in the BRSR list." width="1575" height="782" loading="lazy" decoding="async"></a>
+      <figcaption>Four topics differ from Atul's own BRSR list.</figcaption>
+    </figure>
+    <figure class="fig">
+      <a class="zoom" href="../assets/dma/fig5_scenarios.png" target="_blank" rel="noopener"><img src="../assets/dma/fig5_scenarios.png" alt="Material topics under three scenarios: Strict 4, Base 8, Lenient 10 of 10." width="1041" height="600" loading="lazy" decoding="async"></a>
+      <figcaption>The answer moves from 4 to 10 topics with the thresholds.</figcaption>
+    </figure>
+
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th scope="col">Material risk or opportunity</th><th scope="col">Rs crore</th><th scope="col">Band</th></tr></thead>
+        <tbody>
+        <tr><td>A major process safety incident stops a site, with liability and fines</td><td>463.63</td><td>5</td></tr>
+        <tr><td>More demand for epoxy systems used in wind blades and lightweight parts</td><td>256.50</td><td>4</td></tr>
+        <tr><td>Bans or tighter rules on crop protection actives in India or export markets</td><td>180.50</td><td>4</td></tr>
+        <tr><td>Export customers drop suppliers that cannot show product carbon data and a credible climate plan</td><td>65.80</td><td>3</td></tr>
+        <tr><td>Effluent limits tighten or a regulator orders a plant shut</td><td>57.25</td><td>3</td></tr>
+        <tr><td>Erratic monsoon and heat cut farmer demand for crop protection products</td><td>56.00</td><td>3</td></tr>
+        <tr><td>Carbon price on Scope 1 emissions (India CCTS or a buyer-imposed price)</td><td>40.56</td><td>3</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>What I found</h2>
     <ul>
-      <li>A transparent scoring tool and a worked assessment for a sample company.</li>
-      <li>A clear audit trail from topic list to final material topics.</li>
+      <li>The assessment and Atul's own BRSR list disagree on four topics. Biodiversity, affected communities and consumers are material here because of how crop protection products are used and what a major accident would do to neighbours. The BRSR list frames issues as business risks, so it misses impacts that do not yet cost money.</li>
+      <li>Water is in the BRSR list but not material here. Consumption is 0.77 million kL, the BRSR says no site is in a water-stressed area, and a supply cut is unlikely.</li>
+      <li>The largest financial effect is a major process safety incident: Rs 463.63 crore from three months of lost output at one of three main sites. It sits in the top magnitude band.</li>
+      <li>The human rights rule matters. Value chain workers (S2) are material only because severity takes precedence over likelihood for human rights impacts.</li>
+      <li>Only four topics survive the Strict scenario: E1, E2, S1, S4. The thresholds are the judgement a reviewer will test first.</li>
+      <li>What would change the answer: site hazard data, a biodiversity screening, supplier audit results and finance team estimates. All four are in the document request list.</li>
     </ul>
-    <h2>What the repo will include</h2>
+
+    <h2>Standards used</h2>
     <ul>
-      <li>Scoring workbook with thresholds</li>
-      <li>Matrix chart generator (Python)</li>
-      <li>Assessment write-up for the sample company</li>
+      <li>ESRS 1 General requirements, chapter 3 Double materiality, as revised by Commission Delegated Regulation (EU) 2026/1563 (OJ 21 September 2026; applies to financial years from 1 January 2027)</li>
+      <li>ESRS 2 General disclosures (revised 2026), IRO-1 and SBM-3</li>
+      <li>Commission Delegated Regulation (EU) 2023/2772 of 31 July 2023, first set of ESRS (topic list)</li>
+      <li>EFRAG IG 1 Materiality Assessment Implementation Guidance, May 2024</li>
+      <li>Directive (EU) 2022/2464 (CSRD), as amended by the Omnibus I directive</li>
+      <li>SEBI Master Circular for LODR, 30 January 2026, Section IV-B (BRSR material issues, for the comparison)</li>
     </ul>
-    <div class="note"><strong>Coming soon:</strong> the scoring tool and worked example. The company in this project is fictional.</div>
+
+    <h2>In the repo</h2>
+    <ul>
+      <li>Excel model: rules for three scenarios, financial drivers, topic long list, IRO register, roll-ups, BRSR comparison, data issues and 255 checks</li>
+      <li>Python engine, charts and a Jupyter notebook</li>
+      <li>Document request list with 33 requests grouped by step</li>
+      <li>Living draft of ESRS 2 IRO-1 and SBM-3, point by point, with the evidence still needed</li>
+      <li>Methodology report and a 13-slide deck</li>
+    </ul>
+    <p><a class="btn" href="https://github.com/bhagwatidhekla/double-materiality-assessment" target="_blank" rel="noopener">View the model on GitHub</a></p>
+
+    <div class="note">Independent learning project on public data from Atul Ltd's FY2025-26 annual report and BRSR. Scores and financial sizes are my judgements, not the company's. It was not prepared with or for Atul Ltd.</div>
   </div>
 </main>
 <footer>
