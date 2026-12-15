@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bhagwati Sharan Dhekla | ESG Data and Advisory Portfolio</title>
-  <meta name="description" content="ESG data and GHG accounting specialist. Case studies in SBTi target setting, BRSR, double materiality, ESDD and AI-powered ESG data extraction.">
+  <meta name="description" content="ESG data and GHG accounting specialist. Ten open case studies in SBTi targets, BRSR, double materiality, Scope 3, CBAM, CCTS, product footprints, climate risk and ESDD.">
   <link rel="canonical" href="https://bhagwatidhekla.github.io/">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
@@ -13,14 +13,17 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Bhagwati Sharan Dhekla">
   <meta property="og:title" content="Bhagwati Sharan Dhekla | ESG Data and Advisory Portfolio">
-  <meta property="og:description" content="ESG data and GHG accounting specialist. Case studies in SBTi target setting, BRSR, double materiality, ESDD and AI-powered ESG data extraction.">
+  <meta property="og:description" content="ESG data and GHG accounting specialist. Ten open case studies in SBTi targets, BRSR, double materiality, Scope 3, CBAM, CCTS, product footprints, climate risk and ESDD.">
   <meta property="og:url" content="https://bhagwatidhekla.github.io/">
   <meta property="og:image" content="https://bhagwatidhekla.github.io/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Bhagwati Sharan Dhekla, ESG data, GHG accounting and advisory">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 
@@ -29,192 +32,267 @@
     <a class="brand" href="#top"><img src="assets/name-signature.png" alt="Bhagwati Sharan Dhekla" width="820" height="126"></a>
     <nav>
       <a href="#work">Work</a>
-      <a class="wide" href="#experience">Experience</a>
       <a class="wide" href="#about">About</a>
       <a href="#contact">Contact</a>
+      <a href="resume/Bhagwati-Sharan-Dhekla-Resume.pdf" target="_blank" rel="noopener">Resume</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- HERO -->
   <div class="wrap hero">
     <p class="eyebrow">ESG data, GHG accounting and advisory</p>
     <h1>I turn messy sustainability data into decisions clients can act on.</h1>
-    <p class="lead">4+ years in ESG data and GHG accounting (Scope 1, 2 and 3). I build tools that make ESG work faster, deliver advisory work on SBTi targets and due diligence, and I&#39;m building toolkits for BRSR and double materiality.</p>
+    <p class="lead">4+ years in ESG data and GHG accounting. Ten open case studies on public company data, each with a model you can rerun, plus the AI tool I built at work.</p>
     <div class="btns">
-      <a class="btn" href="#work">See my work</a>
+      <a class="btn" href="#work">See the work</a>
       <a class="btn ghost" href="#contact">Get in touch</a>
-      <a class="btn ghost" href="resume/Bhagwati-Sharan-Dhekla-Resume.pdf" target="_blank" rel="noopener">Download resume</a>
-    </div>
-
-    <div class="highlight" style="margin-top:34px">
-      <div class="big">90% less manual effort</div>
-      <p><strong>AI-powered ESG KPI extraction tool.</strong> I co-developed a system that reads company disclosures and pulls out ESG KPIs automatically, using Python and GenAI. It cut manual effort by 90% with 80% extraction accuracy, and changed how my team handles reporting data. <a href="projects/ai-kpi-extraction.html">Read the case study</a></p>
     </div>
   </div>
 
-  <!-- WORK -->
-  <section id="work">
+  <div class="wrap" style="padding-bottom:56px">
+    <div class="featured">
+      <div class="side">
+        <div class="fig-num">90%</div>
+        <div class="fig-label" style="margin-top:8px">less manual effort, 80% extraction accuracy</div>
+        <div class="src" style="margin-top:6px">Source: delivery results at GIST Impact</div>
+      </div>
+      <div class="body">
+        <p class="eyebrow" style="color:var(--muted);font-size:12px;margin-bottom:6px">Featured &middot; Data and AI</p>
+        <h3>AI-powered ESG KPI extraction</h3>
+        <p class="tagline" style="font-size:15px">company reports to a clean KPI dataset</p>
+        <p style="margin:0 0 14px;color:var(--muted);font-size:15px">A GenAI system that reads disclosures and pulls out ESG KPIs, so analysts check only flagged values.</p>
+        <a class="more" href="projects/ai-kpi-extraction.html">Step inside &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="work" class="work">
     <div class="wrap">
-      <h2>Case studies</h2>
-      <p class="lead" style="font-size:17px">Each case study follows the same format: the problem, my approach, the standard I worked to, and the result. Client details are removed.</p>
-
-      <div class="grid">
-        <div class="card">
-          <span class="badge live">Open model live</span>
-          <h3>SBTi target setting and decarbonisation pathway modelling</h3>
-          <p>Set near-term and net-zero targets with pathways for an Indian specialty chemicals company, then built an open model and ran it on Atul Ltd's public BRSR.</p>
-          <div class="meta">SBTi Near-Term Criteria v5.3.1, Corporate Net-Zero Standard v1.3.1 and v1.3.2, GHG Protocol</div>
-          <a class="more" href="projects/sbti-pathway.html">Read the case study</a>
+      <div class="work-top">
+        <div>
+          <h2>Case studies</h2>
+          <p>Every project leads with one number and where it comes from. Step inside for the method, the model and the checks. Client details are removed.</p>
         </div>
-
-        <div class="card">
-          <span class="badge live">Case study</span>
-          <h3>AI-powered ESG KPI extraction</h3>
-          <p>How we cut manual KPI extraction by 90%, plus an open rebuild that runs on public annual reports.</p>
-          <div class="meta">Python, GenAI, GRI and BRSR KPIs</div>
-          <a class="more" href="projects/ai-kpi-extraction.html">Read the case study</a>
+        <div class="switch" role="group" aria-label="View">
+          <button type="button" data-view="groups" aria-pressed="true">By group</button>
+          <button type="button" data-view="list" aria-pressed="false">Plain list</button>
         </div>
-
-        <div class="card">
-          <span class="badge live">Open model live</span>
-          <h3>BRSR drafting kit</h3>
-          <p>Document request list, living draft and a model that rebuilds every BRSR Core ratio. On Atul Ltd's FY2025-26 BRSR, 8 of 12 ratios did not reproduce.</p>
-          <div class="meta">SEBI Master Circular (Jan 2026), BRSR Core circular (Jul 2023), ISF Industry Standards</div>
-          <a class="more" href="projects/brsr-kit.html">Read the case study</a>
+      </div>
+      <div id="view-groups">
+      <div class="group">
+        <div class="group-head"><span class="code">01</span><h3>Reporting and disclosure</h3><span class="blurb">BRSR and ESRS work, built the way an assurer checks it</span></div>
+        <div class="pgrid">
+        <article class="pcard">
+          <div class="top"><span>01</span><span class="chip">Open model</span></div>
+          <div class="fig-num">8 of 12</div>
+          <div class="fig-label">FY2025-26 BRSR Core ratios that did not reproduce</div>
+          <div class="src">Source: Atul Ltd's public FY2025-26 BRSR</div>
+          <div class="txt">
+            <h4>BRSR drafting kit</h4>
+            <p class="tagline">published BRSR to an assurer-style ratio check</p>
+            <p class="d">Document request list, living draft and a model that rebuilds every BRSR Core ratio.</p>
+          </div>
+          <a class="step" href="projects/brsr-kit.html">Step inside &rarr;</a>
+        </article>
+        <article class="pcard">
+          <div class="top"><span>02</span><span class="chip">Full report</span></div>
+          <div class="fig-num">1,277</div>
+          <div class="fig-label">BRSR data points calculated from raw records</div>
+          <div class="src">Source: a fictional auto components company and its built dataset</div>
+          <div class="txt">
+            <h4>A full BRSR, built from raw data</h4>
+            <p class="tagline">HR, plant and ledger records to a full BRSR</p>
+            <p class="d">A complete FY2025-26 BRSR in Word and PDF, every figure traced to a row in the data.</p>
+          </div>
+          <a class="step" href="projects/brsr-report.html">Step inside &rarr;</a>
+        </article>
+        <article class="pcard">
+          <div class="top"><span>03</span><span class="chip">Open model</span></div>
+          <div class="fig-num">18 of 35</div>
+          <div class="fig-label">impacts, risks and opportunities found material</div>
+          <div class="src">Source: Atul Ltd's FY2025-26 annual report and BRSR</div>
+          <div class="txt">
+            <h4>Double materiality assessment</h4>
+            <p class="tagline">annual report to ESRS material topics</p>
+            <p class="d">A DMA under the revised ESRS: 8 of 10 topics material, every score and threshold open to check.</p>
+          </div>
+          <a class="step" href="projects/double-materiality.html">Step inside &rarr;</a>
+        </article>
         </div>
-
-        <div class="card">
-          <span class="badge live">Full report live</span>
-          <h3>A full BRSR, built from raw data</h3>
-          <p>A complete FY2025-26 BRSR for a fictional auto components company. All 1,277 data points calculated from a built dataset, in Word and PDF.</p>
-          <div class="meta">SEBI Master Circular (Jan 2026), Annexures 16, 17 and 17A, ISF Industry Standards</div>
-          <a class="more" href="projects/brsr-report.html">Read the case study</a>
+      </div>
+      <div class="group">
+        <div class="group-head"><span class="code">02</span><h3>Carbon and targets</h3><span class="blurb">From an inventory to targets, costs and product footprints</span></div>
+        <div class="pgrid">
+        <article class="pcard">
+          <div class="top"><span>04</span><span class="chip">Client work + open model</span></div>
+          <div class="fig-num">32.4%</div>
+          <div class="fig-label">Scope 1+2 cut needed by FY2032-33 for a 1.5&deg;C target</div>
+          <div class="src">Source: open model on Atul Ltd's FY2025-26 BRSR</div>
+          <div class="txt">
+            <h4>SBTi target setting and decarbonisation pathway modelling</h4>
+            <p class="tagline">base-year inventory to SBTi targets and a pathway</p>
+            <p class="d">Targets for a specialty chemicals client, filed for validation on 31 Oct 2026, then rebuilt as an open model.</p>
+          </div>
+          <a class="step" href="projects/sbti-pathway.html">Step inside &rarr;</a>
+        </article>
+        <article class="pcard">
+          <div class="top"><span>05</span><span class="chip">Calculator</span></div>
+          <div class="fig-num">731,726 t</div>
+          <div class="fig-label">CO2e of Scope 3 in the base case, 38% of what Atul reports</div>
+          <div class="src">Source: Atul Ltd's FY2025-26 standalone accounts</div>
+          <div class="txt">
+            <h4>Scope 3 screening calculator</h4>
+            <p class="tagline">profit and loss lines to all 15 Scope 3 categories</p>
+            <p class="d">Purchased chemicals are half the total, and two unreported categories look material.</p>
+          </div>
+          <a class="step" href="projects/scope3-screening.html">Step inside &rarr;</a>
+        </article>
+        <article class="pcard">
+          <div class="top"><span>06</span><span class="chip">Calculator</span></div>
+          <div class="fig-num">EUR 23.6 m</div>
+          <div class="fig-label">CBAM bill for an importer, 2026 to 2034, with actual data (EUR 47.7 m on defaults)</div>
+          <div class="src">Source: Hindalco's public data and the EU CBAM rules of Dec 2025</div>
+          <div class="txt">
+            <h4>CBAM embedded emissions calculator</h4>
+            <p class="tagline">plant emissions to an EU import cost</p>
+            <p class="d">Actual supplier data halves the bill, and CBAM sees only a tenth of the footprint.</p>
+          </div>
+          <a class="step" href="projects/cbam-calculator.html">Step inside &rarr;</a>
+        </article>
+        <article class="pcard">
+          <div class="top"><span>07</span><span class="chip">Open model</span></div>
+          <div class="fig-num">Rs 131.7 cr</div>
+          <div class="fig-label">credit cost in FY2026-27 if nothing changes</div>
+          <div class="src">Source: Hindalco's public data and the GEI Target Rules 2025</div>
+          <div class="txt">
+            <h4>India CCTS compliance model</h4>
+            <p class="tagline">gazette targets to a unit-by-unit credit balance</p>
+            <p class="d">Why the renewable-powered smelters become credit sellers while the older units fall short.</p>
+          </div>
+          <a class="step" href="projects/ccts-model.html">Step inside &rarr;</a>
+        </article>
+        <article class="pcard">
+          <div class="top"><span>08</span><span class="chip">Open model</span></div>
+          <div class="fig-num">19.64 t</div>
+          <div class="fig-label">CO2e per tonne of primary aluminium ingot, cradle to gate</div>
+          <div class="src">Source: Hindalco's FY2025-26 public data, ISO 14067 model</div>
+          <div class="txt">
+            <h4>Product carbon footprint</h4>
+            <p class="tagline">material and energy chain to a footprint per tonne</p>
+            <p class="d">Smelter power from captive coal is three quarters of it, and CBAM counts under a tenth.</p>
+          </div>
+          <a class="step" href="projects/product-carbon-footprint.html">Step inside &rarr;</a>
+        </article>
         </div>
-
-        <div class="card">
-          <span class="badge live">Model live</span>
-          <h3>Double materiality assessment</h3>
-          <p>A full DMA under the revised ESRS on Atul Ltd public data: 35 impacts, risks and opportunities scored, 8 of 10 topics material.</p>
-          <div class="meta">ESRS 1 ch.3 (revised 2026), EFRAG IG 1</div>
-          <a class="more" href="projects/double-materiality.html">Read the case study</a>
+      </div>
+      <div class="group">
+        <div class="group-head"><span class="code">03</span><h3>Risk and investment</h3><span class="blurb">What climate and E&amp;S issues mean for money and deals</span></div>
+        <div class="pgrid">
+        <article class="pcard">
+          <div class="top"><span>09</span><span class="chip">Open model</span></div>
+          <div class="fig-num">108.6%</div>
+          <div class="fig-label">of EBITDA by 2040 under Net Zero 2050 if nothing changes (16.9% with the SBTi plan)</div>
+          <div class="src">Source: Atul Ltd's FY2025-26 data and NGFS Phase V</div>
+          <div class="txt">
+            <h4>Climate risk scenario analysis</h4>
+            <p class="tagline">plant locations and emissions to risk as a share of EBITDA</p>
+            <p class="d">Physical and transition risk for five plants under three NGFS scenarios to 2050.</p>
+          </div>
+          <a class="step" href="projects/climate-risk.html">Step inside &rarr;</a>
+        </article>
+        <article class="pcard">
+          <div class="top"><span>10</span><span class="chip">Toolkit</span></div>
+          <div class="fig-num">6</div>
+          <div class="fig-label">red flags among 19 findings, each a condition before disbursement</div>
+          <div class="src">Source: a fictional Indian SME data room of 46 documents</div>
+          <div class="txt">
+            <h4>ESDD and impact due diligence</h4>
+            <p class="tagline">data room to red flags and a costed action plan</p>
+            <p class="d">IFC Performance Standards review, costed ESAP and a 2X gender check.</p>
+          </div>
+          <a class="step" href="projects/esdd-impact-dd.html">Step inside &rarr;</a>
+        </article>
         </div>
-
-        <div class="card">
-          <span class="badge live">Toolkit live</span>
-          <h3>ESDD and impact due diligence</h3>
-          <p>A full ESDD on a fictional Indian SME: 19 findings under the IFC Performance Standards, 6 red flags, a costed ESAP and a 2X check.</p>
-          <div class="meta">IFC PS (2012), 2X Criteria (2024), IRIS+ 5.3c</div>
-          <a class="more" href="projects/esdd-impact-dd.html">Read the case study</a>
-        </div>
-
-        <div class="card">
-          <span class="badge live">Calculator live</span>
-          <h3>Scope 3 screening calculator</h3>
-          <p>All 15 Scope 3 categories for Atul Ltd from public accounts: purchased chemicals are half the total, and two unreported categories look material.</p>
-          <div class="meta">GHG Protocol Scope 3 Standard (2011), US EPA factors v1.3</div>
-          <a class="more" href="projects/scope3-screening.html">Read the case study</a>
-        </div>
-
-        <div class="card">
-          <span class="badge live">Calculator live</span>
-          <h3>CBAM embedded emissions calculator</h3>
-          <p>What CBAM costs an EU importer of Hindalco aluminium to 2034: actual data halves the bill, and CBAM sees only a tenth of the footprint.</p>
-          <div class="meta">EU CBAM Regulation 2023/956, implementing rules of Dec 2025</div>
-          <a class="more" href="projects/cbam-calculator.html">Read the case study</a>
-        </div>
-
-        <div class="card">
-          <span class="badge live">Model live</span>
-          <h3>India CCTS compliance model</h3>
-          <p>What India&rsquo;s carbon credit scheme costs Hindalco&rsquo;s seven aluminium units, and why its renewable smelters become credit sellers.</p>
-          <div class="meta">CCTS 2023, GEI Target Rules 2025</div>
-          <a class="more" href="projects/ccts-model.html">Read the case study</a>
-        </div>
-
-        <div class="card">
-          <span class="badge live">Model live</span>
-          <h3>Climate risk scenario analysis</h3>
-          <p>Physical and transition risk for a speciality chemicals maker&rsquo;s five plants under three NGFS scenarios to 2050.</p>
-          <div class="meta">IFRS S2, TCFD, NGFS Phase V</div>
-          <a class="more" href="projects/climate-risk.html">Read the case study</a>
-        </div>
-
-        <div class="card">
-          <span class="badge live">Model live</span>
-          <h3>Product carbon footprint</h3>
-          <p>ISO 14067 cradle-to-gate footprint of one tonne of Hindalco primary aluminium ingot, and why CBAM sees under a tenth of it.</p>
-          <div class="meta">ISO 14067, GHG Protocol Product Standard, IAI v2.0</div>
-          <a class="more" href="projects/product-carbon-footprint.html">Read the case study</a>
-        </div>
+      </div>
+      </div>
+      <div id="view-list" class="tbl-wrap" hidden>
+        <table class="plist">
+          <thead><tr><th scope="col" style="width:6%">#</th><th scope="col" style="width:40%">Project</th><th scope="col" style="width:19%">Group</th><th scope="col" style="width:23%">Headline figure</th><th scope="col" style="width:12%">Open</th></tr></thead>
+          <tbody>
+          <tr><td>01</td><th scope="row">BRSR drafting kit<p class="tagline">published BRSR to an assurer-style ratio check</p></th><td>Reporting and disclosure</td><td class="hf">8 of 12 ratios off</td><td><a href="projects/brsr-kit.html">Step inside</a></td></tr>
+          <tr><td>02</td><th scope="row">A full BRSR, built from raw data<p class="tagline">HR, plant and ledger records to a full BRSR</p></th><td>Reporting and disclosure</td><td class="hf">1,277 data points</td><td><a href="projects/brsr-report.html">Step inside</a></td></tr>
+          <tr><td>03</td><th scope="row">Double materiality assessment<p class="tagline">annual report to ESRS material topics</p></th><td>Reporting and disclosure</td><td class="hf">18 of 35 IROs material</td><td><a href="projects/double-materiality.html">Step inside</a></td></tr>
+          <tr><td>04</td><th scope="row">SBTi target setting and decarbonisation pathway modelling<p class="tagline">base-year inventory to SBTi targets and a pathway</p></th><td>Carbon and targets</td><td class="hf">32.4% Scope 1+2 cut</td><td><a href="projects/sbti-pathway.html">Step inside</a></td></tr>
+          <tr><td>05</td><th scope="row">Scope 3 screening calculator<p class="tagline">profit and loss lines to all 15 Scope 3 categories</p></th><td>Carbon and targets</td><td class="hf">731,726 tCO2e</td><td><a href="projects/scope3-screening.html">Step inside</a></td></tr>
+          <tr><td>06</td><th scope="row">CBAM embedded emissions calculator<p class="tagline">plant emissions to an EU import cost</p></th><td>Carbon and targets</td><td class="hf">EUR 23.6 m to 2034</td><td><a href="projects/cbam-calculator.html">Step inside</a></td></tr>
+          <tr><td>07</td><th scope="row">India CCTS compliance model<p class="tagline">gazette targets to a unit-by-unit credit balance</p></th><td>Carbon and targets</td><td class="hf">Rs 131.7 cr in FY27</td><td><a href="projects/ccts-model.html">Step inside</a></td></tr>
+          <tr><td>08</td><th scope="row">Product carbon footprint<p class="tagline">material and energy chain to a footprint per tonne</p></th><td>Carbon and targets</td><td class="hf">19.64 t CO2e per t</td><td><a href="projects/product-carbon-footprint.html">Step inside</a></td></tr>
+          <tr><td>09</td><th scope="row">Climate risk scenario analysis<p class="tagline">plant locations and emissions to risk as a share of EBITDA</p></th><td>Risk and investment</td><td class="hf">108.6% of EBITDA</td><td><a href="projects/climate-risk.html">Step inside</a></td></tr>
+          <tr><td>10</td><th scope="row">ESDD and impact due diligence<p class="tagline">data room to red flags and a costed action plan</p></th><td>Risk and investment</td><td class="hf">6 red flags</td><td><a href="projects/esdd-impact-dd.html">Step inside</a></td></tr>
+          <tr><td>&#9733;</td><th scope="row">AI-powered ESG KPI extraction<p class="tagline">company reports to a clean KPI dataset</p></th><td>Data and AI</td><td class="hf">90% less effort</td><td><a href="projects/ai-kpi-extraction.html">Step inside</a></td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
 
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="wrap">
-      <h2>Experience</h2>
-      <ul class="timeline">
-        <li>
-          <h3>Freelance ESG Consultant</h3>
-          <div class="when">09/2026 to present</div>
-          <ul>
-            <li>Delivered SBTi near-term and net-zero targets with mitigation pathways for a specialty chemicals client, through to validation submission (Sep to Oct 2026, submitted).</li>
-            <li>Working on environmental and social due diligence for investment clients (ongoing).</li>
-          </ul>
-        </li>
-        <li>
-          <h3>Senior Sustainability Analyst, GIST Impact</h3>
-          <div class="when">04/2024 to present</div>
-          <ul>
-            <li>Co-developed an AI-driven ESG KPI extraction system that cut manual effort by 90%, with 80% extraction accuracy.</li>
-            <li>Led an automated data pipeline for a national corporate sustainability ranking, cutting manual effort by 75%.</li>
-            <li>Mentored a team of 8 analysts on ESG data quality and delivery.</li>
-          </ul>
-        </li>
-        <li>
-          <h3>Sustainability Analyst, GIST Impact</h3>
-          <div class="when">07/2022 to 03/2024</div>
-          <ul>
-            <li>Worked on ESG and GHG emissions data (Scope 1, 2 and 3) for listed companies, with quality checks before each delivery.</li>
-          </ul>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
   <section id="about">
-    <div class="wrap">
-      <h2>About</h2>
-      <p class="lead" style="font-size:17px">I'm an environmental engineer who moved into ESG data and now works on advisory projects. I like work where good data leads to a clear decision, whether that's a climate target, a disclosure or an investment call.</p>
-      <figure class="motto">
-        <img src="assets/work-is-worship.png" alt="Work is worship" width="857" height="160" loading="lazy">
-        <figcaption>The line I work by.</figcaption>
-      </figure>
-
-      <h3>Frameworks</h3>
-      <ul class="tags" style="margin-bottom:22px">
-        <li>GHG Protocol</li><li>SBTi</li><li>BRSR and BRSR Core</li><li>GRI</li>
-        <li>CSRD and ESRS</li><li>CDP</li><li>TNFD</li><li>IFC Performance Standards</li>
-      </ul>
-
-      <h3>Tools</h3>
-      <ul class="tags" style="margin-bottom:22px">
-        <li>Python</li><li>SQL</li><li>Snowflake</li><li>Power BI</li><li>Tableau</li>
-        <li>Excel</li><li>Google Colab</li><li>GenAI tools</li>
-      </ul>
-
-      <h3>Education</h3>
-      <p style="margin:0">M.Tech, Environmental Engineering, IIT Guwahati<br>B.E., Civil Engineering, M.I.T.S. Gwalior</p>
+    <div class="wrap split">
+      <div>
+        <h2>About</h2>
+        <p style="color:var(--muted)">I'm an environmental engineer who moved into ESG data and now works on advisory projects. I like work where good data leads to a clear decision, whether that's a climate target, a disclosure or an investment call.</p>
+        <figure class="motto">
+          <img src="assets/work-is-worship.png" alt="Work is worship" width="857" height="160" loading="lazy">
+          <figcaption>The line I work by.</figcaption>
+        </figure>
+        <h3>Frameworks</h3>
+        <ul class="tags" style="margin-bottom:22px">
+          <li>GHG Protocol</li><li>SBTi</li><li>BRSR and BRSR Core</li><li>GRI</li>
+          <li>CSRD and ESRS</li><li>CDP</li><li>TNFD</li><li>IFC Performance Standards</li>
+        </ul>
+        <h3>Tools</h3>
+        <ul class="tags" style="margin-bottom:22px">
+          <li>Python</li><li>SQL</li><li>Snowflake</li><li>Power BI</li><li>Tableau</li>
+          <li>Excel</li><li>Google Colab</li><li>GenAI tools</li>
+        </ul>
+        <h3>Education</h3>
+        <p style="margin:0">M.Tech, Environmental Engineering, IIT Guwahati<br>B.E., Civil Engineering, M.I.T.S. Gwalior</p>
+      </div>
+      <div id="experience">
+        <h2>Experience</h2>
+        <ul class="timeline">
+          <li>
+            <h3>Freelance ESG Consultant</h3>
+            <div class="when">09/2026 to present</div>
+            <ul>
+              <li>Delivered SBTi near-term and net-zero targets with mitigation pathways for a specialty chemicals client, through to validation submission (Sep to Oct 2026, submitted).</li>
+              <li>Working on environmental and social due diligence for investment clients (ongoing).</li>
+            </ul>
+          </li>
+          <li>
+            <h3>Senior Sustainability Analyst, GIST Impact</h3>
+            <div class="when">04/2024 to present</div>
+            <ul>
+              <li>Co-developed an AI-driven ESG KPI extraction system that cut manual effort by 90%, with 80% extraction accuracy.</li>
+              <li>Led an automated data pipeline for a national corporate sustainability ranking, cutting manual effort by 75%.</li>
+              <li>Mentored a team of 8 analysts on ESG data quality and delivery.</li>
+            </ul>
+          </li>
+          <li>
+            <h3>Sustainability Analyst, GIST Impact</h3>
+            <div class="when">07/2022 to 03/2024</div>
+            <ul>
+              <li>Worked on ESG and GHG emissions data (Scope 1, 2 and 3) for listed companies, with quality checks before each delivery.</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section id="contact">
+  <section id="contact" class="dark">
     <div class="wrap">
       <h2>Let's work together</h2>
       <p class="lead" style="font-size:17px">Open to ESG consulting and advisory projects, full-time roles, and ESG product teams. Based in India, happy to work remotely.</p>
@@ -233,5 +311,15 @@
   <div class="wrap">&copy; 2026 Bhagwati Sharan Dhekla. All case studies use public or anonymised information. No client or employer data is shared.</div>
 </footer>
 
+<script>
+document.querySelectorAll('.switch button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var v = b.getAttribute('data-view');
+    document.querySelectorAll('.switch button').forEach(function (o) { o.setAttribute('aria-pressed', String(o === b)); });
+    document.getElementById('view-groups').hidden = v !== 'groups';
+    document.getElementById('view-list').hidden = v !== 'list';
+  });
+});
+</script>
 </body>
 </html>
